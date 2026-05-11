@@ -1,0 +1,18 @@
+﻿@page "/"
+
+<h1>AI Robot Control App</h1>
+
+<p>@statusMessage</p>
+
+<button @onclick="Wave">
+    Wave at Human
+</button>
+
+@code {
+    private string statusMessage = "Robot Ready";
+
+    private void Wave()
+    {
+        statusMessage = "Robot is waving";
+    }
+}
